@@ -86,7 +86,7 @@ By default the VM gets a DHCP address. We pin it to `192.168.56.10` so the dashb
 
 1. **Start the VM** → log in:
    - Username: `wazuh-user`
-   - Password: `wazuh` (change this immediately)
+   - Password: `wazuh`
 
 2. Find the host-only interface name:
    ```bash
@@ -185,7 +185,7 @@ sudo /usr/share/wazuh-indexer/plugins/opensearch-security/tools/securityadmin.sh
 ### Wazuh Web Dashboard (HTTPS port 443)
 
 Open in browser: `https://192.168.56.10`  
-Default: username `admin`, password `admin` (or what was shown at first boot).
+Default: username `admin`, password `admin`.
 
 ---
 
