@@ -78,7 +78,7 @@ WAZUH_VERIFY_SSL=false
 
 INDEXER_URL=https://192.168.56.10:9200
 INDEXER_USERNAME=admin
-INDEXER_PASSWORD=<your indexer admin password>
+INDEXER_PASSWORD=admin
 INDEXER_VERIFY_SSL=false
 ```
 
